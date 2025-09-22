@@ -1,0 +1,2 @@
+# ScaleLabChat
+Private RAG System
